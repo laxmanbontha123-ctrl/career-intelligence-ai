@@ -2,6 +2,14 @@
 
 An AI-assisted career development platform that helps learners understand their current skills, identify gaps for a target role, plan focused learning, and prepare for applications and interviews.
 
+**Live application:** [career-intelligence-ai-six.vercel.app](https://career-intelligence-ai-six.vercel.app)
+
+## Application preview
+
+![CareerIntel landing page preview](images/careerintel-landing.webp)
+
+The preview above shows the public landing page. Sign in to explore personalized learner features.
+
 ## What it does
 
 - **Learner profile and onboarding** — capture education details, current year, skills, experience, and target role.
@@ -42,7 +50,7 @@ An AI-assisted career development platform that helps learners understand their 
 
 ### 1. Clone and install
 
-```
+```bash
 git clone https://github.com/laxmanbontha123-ctrl/career-intelligence-ai.git
 cd career-intelligence-ai
 npm install
@@ -50,9 +58,9 @@ npm install
 
 ### 2. Configure environment variables
 
-Create a local .env.local file in the project root. Add the values for your own services:
+Create a local `.env.local` file in the project root. Add the values for your own services:
 
-```
+```env
 DATABASE_URL=
 SESSION_SECRET=
 
@@ -75,28 +83,28 @@ GEMINI_API_KEY=
 GEMINI_MODEL=
 ```
 
-Use a MariaDB/MySQL connection URL for DATABASE_URL. Keep Firebase Admin credentials, SMTP credentials, the session secret, and AI API keys private. Do not commit .env.local.
+Use a MariaDB/MySQL connection URL for `DATABASE_URL`. Keep Firebase Admin credentials, SMTP credentials, the session secret, and AI API keys private. Do not commit `.env.local`.
 
 ### 3. Prepare the database
 
 After configuring the database connection, apply the committed Prisma migrations and generate the Prisma client:
 
-```
+```bash
 npx prisma migrate deploy
 npx prisma generate
 ```
 
 ### 4. Run the application
 
-```
+```bash
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open [http://localhost:3000](http://localhost:3000).
 
 ### Useful commands
 
-```
+```bash
 npm run lint
 npm run build
 npm run start
@@ -104,10 +112,10 @@ npm run start
 
 ## Project structure
 
-- app/ — application pages and API routes
-- lib/ — authentication, database, resume extraction, and role-skill utilities
-- prisma/ — database schema and migrations
-- public/ — static assets
+- `app/` — application pages and API routes
+- `lib/` — authentication, database, resume extraction, and role-skill utilities
+- `prisma/` — database schema and migrations
+- `public/` — static assets
 
 ## Notes
 
